@@ -28,13 +28,20 @@ This repository contains both **Frontend (client)** and **Backend (server)** for
 ### 1️⃣ Clone the Repository
 git clone https://github.com/AbhinandanDaksh/AppexigoTask.git
 
-cd AppexigoTask/project
 cd server
 npm install
 npm start   # or nodemon index.js
-cd client
+
+
+cd ../client
 npm install
 npm run dev
+
+
+
+
+## 📌 Environment Variables
+Create a `.env` file inside **server/** with the following:
 
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
